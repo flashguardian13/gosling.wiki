@@ -1,1 +1,1 @@
-Welcome to the gosling wiki!
+Welcome to the gosling wiki! Pretty sparse at the moment, but you can find a tutorial [here](https://github.com/flashguardian13/gosling/wiki/Tutorial). Also, check out the RDocs that ship with the gem if you have any questions. Enjoy!
