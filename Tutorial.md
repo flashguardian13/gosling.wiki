@@ -1,5 +1,3 @@
-## Tutorial
-
 First, you'll want to be familiar with Gosu, because this gem relies on Gosu pretty heavily. Start [here](https://github.com/gosu/gosu) if you're unfamiliar.
 
 In order to create a basic 2D app, you'll first need to instantiate a `Gosu::Window`. All of the magic happens in the window. `Gosu::Window` is a module, so we'll need to make our own class which inherits from it.
